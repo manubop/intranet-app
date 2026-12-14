@@ -23,6 +23,6 @@
   },
   "devDependencies": {
     "@stylistic/eslint-plugin-js": "^2.8.0",
-    "eslint": "^8.57.1"
+    "eslint": "^10.17.0"
   }
 }
